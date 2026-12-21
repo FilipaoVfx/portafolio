@@ -7,15 +7,15 @@
 // estrecha a propósito —el argumento se lee de un vistazo— y el gráfico se
 // queda con el ancho.
 //
-// Color: lima es el voto que ya tiene destino, magenta el destino contrario,
-// ámbar el margen y el blanco apagado lo que no se mueve. Dentro de cada rol
+// Color: magenta es el voto que ya tiene destino, violeta el destino contrario,
+// rosa pálido el margen y el blanco apagado lo que no se mueve. Dentro de cada rol
 // el tono codifica la intensidad, así una barra floja se ve floja.
 import { electoral, tr } from '@/data/electoral';
 
 const { mobility, distributions, totals, margin } = electoral;
 
-const AMBER = '255 177 61';
-const LIME = '198 255 61';
+const AMBER = '255 179 230';
+const LIME = '255 43 214';
 const tone = (rgb: string, t: number) => `rgb(${rgb} / ${(0.32 + 0.68 * t).toFixed(2)})`;
 
 // 1 — movilidad por segmento, solo donde hay masa suficiente.
@@ -48,9 +48,9 @@ const marginIndeciso = margin.segments.find((x) => x.value === 'indeciso')?.n ??
 const marginDuro = margin.segments.find((x) => x.value === 'militante_duro')?.n ?? 0;
 
 const legend = [
-  { label: 'hacia A', cls: 'bg-accent-lime' },
-  { label: 'hacia B', cls: 'bg-accent-magenta' },
-  { label: 'el margen', cls: 'bg-accent-amber' },
+  { label: 'hacia A', cls: 'bg-neon-magenta' },
+  { label: 'hacia B', cls: 'bg-neon-violet' },
+  { label: 'el margen', cls: 'bg-neon-blush' },
   { label: 'no se mueve', cls: 'bg-white/25' },
 ];
 ---
@@ -110,15 +110,15 @@ const legend = [
     <div class="lg:col-span-7 lg:col-start-6">
       <div class="grid grid-cols-3 gap-8">
         <div>
-          <div class="heading-display text-5xl md:text-6xl text-accent-lime tabular-nums leading-none">{toA}</div>
+          <div class="heading-display text-5xl md:text-6xl text-neon-magenta tabular-nums leading-none">{toA}</div>
           <div class="mt-3 font-mono text-[10px] uppercase tracking-[0.16em] text-white/55">hacia A</div>
         </div>
         <div>
-          <div class="heading-display text-5xl md:text-6xl text-accent-magenta tabular-nums leading-none">{toB}</div>
+          <div class="heading-display text-5xl md:text-6xl text-neon-violet tabular-nums leading-none">{toB}</div>
           <div class="mt-3 font-mono text-[10px] uppercase tracking-[0.16em] text-white/55">hacia B</div>
         </div>
         <div>
-          <div class="heading-display text-5xl md:text-6xl text-accent-amber tabular-nums leading-none">{open}</div>
+          <div class="heading-display text-5xl md:text-6xl text-neon-blush tabular-nums leading-none">{open}</div>
           <div class="mt-3 font-mono text-[10px] uppercase tracking-[0.16em] text-white/55">en disputa</div>
         </div>
       </div>
@@ -163,8 +163,8 @@ const legend = [
 
     <div class="lg:col-span-7 lg:col-start-6">
       <div class="flex items-baseline justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.18em]">
-        <span class="text-accent-lime">ya decidió · {margin.decided.n}</span>
-        <span class="text-accent-amber">el margen · {margin.open.n}</span>
+        <span class="text-neon-magenta">ya decidió · {margin.decided.n}</span>
+        <span class="text-neon-blush">el margen · {margin.open.n}</span>
       </div>
 
       <ul class="mt-5 grid gap-4">
@@ -191,7 +191,7 @@ const legend = [
           <span class="ml-3 font-mono text-[10px] uppercase tracking-[0.16em] text-white/55">rabia · {angryStuck}%</span>
         </div>
         <div>
-          <span class="heading-display text-5xl text-accent-amber tabular-nums">{margin.mobile.n}</span>
+          <span class="heading-display text-5xl text-neon-blush tabular-nums">{margin.mobile.n}</span>
           <span class="ml-3 font-mono text-[10px] uppercase tracking-[0.16em] text-white/55">frustración · {frustratedMoving}%</span>
         </div>
       </div>

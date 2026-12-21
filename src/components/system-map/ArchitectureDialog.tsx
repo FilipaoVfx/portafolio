@@ -240,7 +240,7 @@ export default function ArchitectureDialog({ slug, title, subtitle, accentClass,
           <button
             type="button"
             onClick={requestClose}
-            className="flex shrink-0 items-center gap-2 border-2 border-white/20 px-3 py-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/75 transition hover:border-white/60 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime"
+            className="flex shrink-0 items-center gap-2 border-2 border-white/20 px-3 py-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/75 transition hover:border-white/60 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta"
           >
             Cerrar
             <kbd className="hidden border border-white/20 px-1 text-[10px] text-white/45 md:inline">esc</kbd>

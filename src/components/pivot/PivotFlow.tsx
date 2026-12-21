@@ -111,7 +111,7 @@ export default function PivotFlow() {
             aria-pressed={!playing && act === k}
             className={`px-3 py-2 font-mono text-[11px] uppercase tracking-[0.18em] border transition ${
               !playing && act === k
-                ? 'border-accent-lime bg-accent-lime text-ink-950'
+                ? 'border-neon-magenta bg-neon-magenta text-ink-950'
                 : 'border-white/15 bg-white/5 text-white/60 hover:text-white hover:border-white/40'
             }`}
           >
@@ -124,7 +124,7 @@ export default function PivotFlow() {
             setAct(0);
             setPlaying(true);
           }}
-          className="ml-auto inline-flex items-center gap-2 border-2 border-black bg-accent-lime px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-ink-950 shadow-[4px_4px_0_0_#000] transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5"
+          className="ml-auto inline-flex items-center gap-2 border-2 border-black bg-neon-magenta px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-ink-950 shadow-[4px_4px_0_0_#000] transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5"
         >
           {playing ? 'reproduciendo…' : 'reproducir ▸'}
         </button>

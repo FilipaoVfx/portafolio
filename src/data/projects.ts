@@ -165,8 +165,8 @@ export const projects: Project[] = [
 ];
 
 export const stackTokens = {
-  frontend: { color: '#c6ff3d', label: 'Interfaz' },
-  backend: { color: '#3df0ff', label: 'Servidor' },
-  infra: { color: '#ff3dd1', label: 'Infraestructura' },
-  data: { color: '#ffb13d', label: 'Datos' },
+  frontend: { color: '#ff2bd6', label: 'Interfaz' },
+  backend: { color: '#7a5cff', label: 'Servidor' },
+  infra: { color: '#ff5fa2', label: 'Infraestructura' },
+  data: { color: '#ffb3e6', label: 'Datos' },
 } as const;

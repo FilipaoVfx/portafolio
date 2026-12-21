@@ -14,10 +14,10 @@ const C = electoral.codes;
 const i = (list: readonly string[], v: string) => list.indexOf(v);
 
 export const COLOR = {
-  lime: '#c6ff3d',
-  electric: '#3df0ff',
-  magenta: '#ff3dd1',
-  amber: '#ffb13d',
+  lime: '#ff2bd6',
+  electric: '#7a5cff',
+  magenta: '#b14dff',
+  amber: '#ffb3e6',
   dim: 'rgba(255,255,255,0.16)',
   faint: 'rgba(255,255,255,0.08)',
   plain: 'rgba(255,255,255,0.55)',

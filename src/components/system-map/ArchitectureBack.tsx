@@ -101,7 +101,7 @@ export default function ArchitectureBack({ ir }: { ir: Architecture }) {
     <div>
       <div className="flex items-start justify-between gap-3">
         <h4 ref={detailHeading} tabIndex={-1} className="heading-display text-xl leading-tight outline-none">{title}</h4>
-        <button type="button" onClick={close} className="shrink-0 border border-white/20 px-2 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-white/65 transition hover:border-white/50 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime">
+        <button type="button" onClick={close} className="shrink-0 border border-white/20 px-2 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-white/65 transition hover:border-white/50 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta">
           Cerrar
         </button>
       </div>
@@ -140,8 +140,8 @@ export default function ArchitectureBack({ ir }: { ir: Architecture }) {
               setFlowId(f.id);
               setSelection(null);
             }}
-            className={`border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime ${
-              f.id === flow.id ? 'border-accent-lime bg-accent-lime text-ink-950' : 'border-white/20 text-white/65 hover:border-white/50'
+            className={`border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta ${
+              f.id === flow.id ? 'border-neon-magenta bg-neon-magenta text-ink-950' : 'border-white/20 text-white/65 hover:border-white/50'
             }`}
           >
             {f.name}
@@ -155,12 +155,12 @@ export default function ArchitectureBack({ ir }: { ir: Architecture }) {
             <button
               type="button"
               onClick={(e) => open({ kind: 'step', id: s.id }, e.currentTarget)}
-              className="flex w-full items-start gap-2.5 border border-transparent px-2 py-1.5 text-left transition hover:border-white/15 hover:bg-white/[0.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime"
+              className="flex w-full items-start gap-2.5 border border-transparent px-2 py-1.5 text-left transition hover:border-white/15 hover:bg-white/[0.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta"
             >
-              <span className="min-w-[1.4rem] font-mono text-xs font-bold text-accent-lime">{String(i + 1).padStart(2, '0')}</span>
+              <span className="min-w-[1.4rem] font-mono text-xs font-bold text-neon-magenta">{String(i + 1).padStart(2, '0')}</span>
               <span className="flex-1 text-sm text-white/85">
                 {s.label}
-                {s.artifact && <span className="block font-mono text-[11px] text-accent-electric/80">{s.artifact}</span>}
+                {s.artifact && <span className="block font-mono text-[11px] text-neon-ultra/80">{s.artifact}</span>}
               </span>
               <ConfidenceBadge level={s.confidence} compact />
             </button>
@@ -180,8 +180,8 @@ export default function ArchitectureBack({ ir }: { ir: Architecture }) {
             role="tab"
             aria-selected={view === v.id}
             onClick={() => changeView(v.id)}
-            className={`px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime ${
-              view === v.id ? 'text-white underline decoration-accent-lime decoration-2 underline-offset-[6px]' : 'text-white/45 hover:text-white/80'
+            className={`px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta ${
+              view === v.id ? 'text-white underline decoration-neon-magenta decoration-2 underline-offset-[6px]' : 'text-white/45 hover:text-white/80'
             }`}
           >
             {v.label}
@@ -277,7 +277,7 @@ function LayerList({ ir, grid, components, highlight, selected, onSelect }: {
                       type="button"
                       aria-pressed={selected === id}
                       onClick={(e) => onSelect(id, e.currentTarget)}
-                      className={`flex w-full items-center gap-3 border-2 bg-ink-900 px-3 py-2.5 text-left transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime ${c.type === 'external' ? 'border-dashed' : ''} ${dim ? 'opacity-35' : ''}`}
+                      className={`flex w-full items-center gap-3 border-2 bg-ink-900 px-3 py-2.5 text-left transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta ${c.type === 'external' ? 'border-dashed' : ''} ${dim ? 'opacity-35' : ''}`}
                       style={{ borderColor: selected === id ? COMPONENT_TYPE[c.type].color : 'rgba(255,255,255,0.14)' }}
                     >
                       <span className="inline-block h-2 w-2 shrink-0" style={{ backgroundColor: COMPONENT_TYPE[c.type].color }} aria-hidden="true" />

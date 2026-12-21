@@ -9,9 +9,9 @@
   html, body {
     @apply bg-ink-950 text-white font-display antialiased;
     background-image:
-      radial-gradient(circle at 15% 10%, rgba(198,255,61,0.10), transparent 45%),
-      radial-gradient(circle at 85% 80%, rgba(61,240,255,0.10), transparent 45%),
-      radial-gradient(circle at 50% 50%, rgba(255,61,209,0.05), transparent 60%);
+      radial-gradient(circle at 15% 10%, rgba(255,43,214,0.12), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(177,77,255,0.12), transparent 45%),
+      radial-gradient(circle at 50% 50%, rgba(122,92,255,0.05), transparent 60%);
   }
   body::before {
     content: '';
@@ -19,14 +19,14 @@
     inset: 0;
     pointer-events: none;
     background-image:
-      linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      linear-gradient(rgba(255,43,214,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,43,214,0.05) 1px, transparent 1px);
     background-size: 48px 48px;
     mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
     z-index: 0;
   }
   ::selection {
-    @apply bg-accent-lime text-ink-950;
+    @apply bg-neon-magenta text-ink-950;
   }
 }
 
@@ -54,7 +54,7 @@
     @apply inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-mono uppercase tracking-wider border border-white/15 bg-white/5 rounded;
   }
   .btn-brutal {
-    @apply inline-flex items-center gap-2 px-5 py-3 font-bold uppercase tracking-wide border-2 border-black bg-accent-lime text-ink-950 shadow-brutal transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brutal-lg active:translate-x-0 active:translate-y-0 active:shadow-none;
+    @apply inline-flex items-center gap-2 px-5 py-3 font-bold uppercase tracking-wide border-2 border-black bg-neon-magenta text-ink-950 shadow-brutal transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brutal-lg active:translate-x-0 active:translate-y-0 active:shadow-none;
   }
   .btn-ghost {
     @apply inline-flex items-center gap-2 px-5 py-3 font-bold uppercase tracking-wide border-2 border-white/30 bg-white/5 text-white backdrop-blur-md transition hover:border-white/60 hover:bg-white/10;
@@ -79,7 +79,7 @@
     inset: 0;
     pointer-events: none;
     background:
-      linear-gradient(135deg, rgba(198,255,61,0.08), transparent 42%),
+      linear-gradient(135deg, rgba(255,43,214,0.08), transparent 42%),
       repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 14px);
     opacity: 0.7;
     mix-blend-mode: screen;
@@ -138,15 +138,15 @@
     justify-content: center;
     border: 1px solid rgba(255,255,255,0.14);
     background:
-      linear-gradient(135deg, rgba(61,240,255,0.08), transparent 45%),
-      rgba(8,9,14,0.9);
+      linear-gradient(135deg, rgba(177,77,255,0.08), transparent 45%),
+      rgba(13,6,18,0.9);
     padding: 1rem;
     backface-visibility: hidden;
     box-shadow: 5px 5px 0 0 rgba(255,255,255,0.08);
   }
   .flip-card-back {
     transform: rotateY(180deg);
-    border-color: rgba(198,255,61,0.32);
+    border-color: rgba(255,43,214,0.4);
   }
 
   /* Menú móvil: <details> nativo, sin JS */
@@ -203,7 +203,7 @@
   .sm-scrim {
     position: fixed;
     inset: 0;
-    background: rgba(6, 6, 10, 0.55);
+    background: rgba(7, 3, 10, 0.55);
     -webkit-backdrop-filter: blur(14px) saturate(115%);
     backdrop-filter: blur(14px) saturate(115%);
   }
@@ -248,6 +248,77 @@
   @media (prefers-reduced-motion: reduce) {
     .case-cta__arrow {
       transition: none;
+    }
+  }
+}
+
+/* Museo cyberpunk: sala oscura con luz de tubo neón. */
+@layer components {
+  /* Cartela de catálogo: etiqueta mono con borde fino. */
+  .plaque {
+    @apply inline-flex items-center gap-2 px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.2em] text-neon-blush/90 border border-neon-magenta/40 bg-ink-900/70;
+  }
+  /* Marco fino con brillo interior, como una vitrina iluminada. */
+  .exhibit-frame {
+    @apply relative border border-neon-magenta/40 bg-ink-900/60;
+    box-shadow:
+      inset 0 0 24px rgba(255, 43, 214, 0.12),
+      0 0 0 1px rgba(7, 3, 10, 0.8),
+      0 0 32px rgba(177, 77, 255, 0.12);
+  }
+  .exhibit-frame:hover,
+  .exhibit-frame:focus-within {
+    border-color: rgba(255, 43, 214, 0.7);
+    box-shadow:
+      inset 0 0 32px rgba(255, 43, 214, 0.2),
+      0 0 0 1px rgba(7, 3, 10, 0.8),
+      0 0 40px rgba(255, 43, 214, 0.35);
+  }
+  /* Texto de tubo neón. */
+  .neon-text {
+    @apply text-neon-magenta;
+    text-shadow:
+      0 0 6px rgba(255, 43, 214, 0.7),
+      0 0 22px rgba(255, 43, 214, 0.45),
+      0 0 48px rgba(177, 77, 255, 0.35);
+  }
+  /* Foco de sala: luz radial que cae desde arriba. */
+  .spotlight {
+    position: relative;
+  }
+  .spotlight::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse 70% 55% at 50% 0%, rgba(255, 43, 214, 0.18), rgba(177, 77, 255, 0.08) 45%, transparent 75%);
+  }
+  .spotlight > * {
+    position: relative;
+    z-index: 1;
+  }
+  /* Líneas de barrido muy sutiles; el desplazamiento es opcional. */
+  .scanlines {
+    position: relative;
+  }
+  .scanlines::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .scanlines--animated::after {
+      background-size: 100% 3px;
+      animation: scanlines-drift 8s linear infinite;
+    }
+  }
+  @keyframes scanlines-drift {
+    to {
+      background-position: 0 12px;
     }
   }
 }

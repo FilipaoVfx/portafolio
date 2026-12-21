@@ -5,16 +5,24 @@ export default {
     extend: {
       colors: {
         ink: {
-          950: '#06060a',
-          900: '#0a0a12',
-          800: '#11111c',
-          700: '#1a1a2a',
+          950: '#07030a',
+          900: '#0d0612',
+          800: '#160a1d',
+          700: '#22102b',
         },
+        neon: {
+          magenta: '#ff2bd6',
+          pink: '#ff5fa2',
+          violet: '#b14dff',
+          ultra: '#7a5cff',
+          blush: '#ffb3e6',
+        },
+        // Alias de la paleta anterior: apuntan a neon-* para no romper nada.
         accent: {
-          lime: '#c6ff3d',
-          electric: '#3df0ff',
-          magenta: '#ff3dd1',
-          amber: '#ffb13d',
+          lime: '#ff2bd6',
+          electric: '#7a5cff',
+          magenta: '#ff5fa2',
+          amber: '#ffb3e6',
         },
         glass: {
           white: 'rgba(255,255,255,0.06)',
@@ -28,9 +36,10 @@ export default {
       boxShadow: {
         brutal: '6px 6px 0 0 #000',
         'brutal-lg': '10px 10px 0 0 #000',
-        'brutal-accent': '6px 6px 0 0 #c6ff3d',
-        glow: '0 0 40px rgba(198,255,61,0.35)',
-        'glow-cyan': '0 0 40px rgba(61,240,255,0.35)',
+        'brutal-accent': '6px 6px 0 0 #ff2bd6',
+        glow: '0 0 40px rgba(255,43,214,0.35)',
+        'glow-violet': '0 0 40px rgba(177,77,255,0.35)',
+        'glow-cyan': '0 0 40px rgba(177,77,255,0.35)',
       },
       backdropBlur: {
         xs: '2px',

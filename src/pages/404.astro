@@ -5,16 +5,17 @@ const homePath = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 
 <Base title="404 — FilipaoVfx" description="Página no encontrada" noindex>
-  <section class="min-h-[70vh] flex items-center justify-center px-4">
+  <section class="spotlight scanlines min-h-[70vh] flex items-center justify-center px-4">
     <div class="text-center max-w-xl">
-      <div class="font-display font-bold text-[140px] md:text-[200px] leading-none text-accent-lime select-none">
+      <p class="plaque">SALA 404 · OBRA —</p>
+      <div class="font-display font-bold text-[140px] md:text-[200px] leading-none neon-text select-none mt-4">
         404
       </div>
-      <h1 class="heading-display text-2xl md:text-3xl mt-2">Nodo no encontrado.</h1>
+      <h1 class="heading-display text-2xl md:text-3xl mt-2">Sala no encontrada.</h1>
       <p class="mt-4 text-white/60">
-        La ruta que buscas no existe en el grafo. Vuelve al flujo principal.
+        Esta sala no está en el catálogo: la obra fue retirada o nunca se expuso. Vuelve al vestíbulo.
       </p>
-      <a href={homePath} class="btn-brutal mt-8">← volver al inicio</a>
+      <a href={homePath} class="btn-brutal mt-8">← volver al vestíbulo</a>
     </div>
   </section>
 </Base>

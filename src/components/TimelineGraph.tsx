@@ -51,10 +51,12 @@ const sentimentCards = [
 export default function TimelineGraph() {
   return (
     <section id="logros" className="relative pt-8 md:pt-14 pb-0 scroll-mt-24 overflow-hidden">
-      <div className="absolute inset-x-0 top-10 h-px bg-gradient-to-r from-transparent via-accent-electric/45 to-transparent" />
+      <div className="absolute inset-x-0 top-10 h-px bg-gradient-to-r from-transparent via-neon-magenta/55 to-transparent shadow-[0_0_12px_rgba(255,43,214,0.5)]" />
+      <span aria-hidden="true" className="absolute left-1/2 top-10 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-neon-magenta shadow-[0_0_12px_#ff2bd6]" />
       <div className="mx-auto max-w-6xl px-6 sm:px-8 md:px-12 lg:px-14">
         <div className="mb-10 grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
+            <span className="plaque">SALA 03 · LÍNEA DE TIEMPO</span>
             <h2 className="heading-display text-3xl md:text-5xl mt-3">
               Trayectoria y reconocimiento
             </h2>
@@ -66,7 +68,7 @@ export default function TimelineGraph() {
         </div>
 
         <div className="relative achievement-editorial border-y border-white/10 py-6 md:py-8">
-          <div className="absolute left-4 top-0 -translate-y-1/2 bg-accent-lime px-3 py-1 font-mono text-[10px] uppercase tracking-[0.24em] text-ink-950 shadow-[3px_3px_0_0_#000]">
+          <div className="absolute left-4 top-0 -translate-y-1/2 bg-neon-magenta px-3 py-1 font-mono text-[10px] uppercase tracking-[0.24em] text-ink-950 shadow-[3px_3px_0_0_#22102b]">
             hackathon / IA
           </div>
           <div className="grid auto-rows-auto gap-5 lg:grid-cols-12 lg:items-stretch">
@@ -86,13 +88,13 @@ export default function TimelineGraph() {
               </p>
               <div className="mt-6 grid grid-cols-2 gap-3">
                 <div className="border border-white/10 bg-white/[0.04] p-4">
-                  <div className="heading-display text-4xl text-accent-lime">92%</div>
+                  <div className="heading-display text-4xl text-neon-magenta">92%</div>
                   <div className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-white/45">
                     precisión leads
                   </div>
                 </div>
                 <div className="border border-white/10 bg-white/[0.04] p-4">
-                  <div className="heading-display text-4xl text-accent-electric">3</div>
+                  <div className="heading-display text-4xl text-neon-ultra">3</div>
                   <div className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-white/45">
                     modelos IA
                   </div>
@@ -103,8 +105,8 @@ export default function TimelineGraph() {
             <article className="achievement-bento lg:col-span-7">
               <div className="grid gap-4 md:grid-cols-3">
                 {impactPoints.map((point, index) => (
-                  <div key={point} className="border-l-2 border-accent-lime/70 bg-black/20 p-4">
-                    <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-electric">
+                  <div key={point} className="border-l-2 border-neon-magenta/70 bg-black/20 p-4">
+                    <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-neon-ultra">
                       0{index + 1}
                     </div>
                     <p className="mt-3 text-sm leading-relaxed text-white/72">{point}</p>
@@ -132,8 +134,8 @@ export default function TimelineGraph() {
                   />
                   <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,transparent_55%,rgba(8,9,14,0.36))]" />
                 </div>
-                <figcaption className="flex flex-col gap-1 border-t-2 border-white/75 bg-ink-950 px-3 py-3 text-white sm:flex-row sm:items-center sm:justify-between">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-electric/80">
+                <figcaption className="flex flex-col gap-1 border-t border-neon-magenta/40 bg-ink-950 px-3 py-3 text-white sm:flex-row sm:items-center sm:justify-between">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-neon-ultra/80">
                     {item.eyebrow}
                   </span>
                   <span className="heading-display text-lg leading-none text-white/90">
@@ -142,18 +144,18 @@ export default function TimelineGraph() {
                 </figcaption>
               </figure>
             ))}
-            <div className="lg:col-span-7 flex flex-col justify-center gap-4 border-l-2 border-accent-lime/70 bg-black/20 px-5 py-4 text-white/72 md:flex-row md:items-center md:justify-between">
+            <div className="lg:col-span-7 flex flex-col justify-center gap-4 border-l-2 border-neon-magenta/70 bg-black/20 px-5 py-4 text-white/72 md:flex-row md:items-center md:justify-between">
               <p className="max-w-3xl leading-relaxed">
                 La competencia fue realizada el 21 de noviembre de 2025 en Armenia,
                 Quindío.
               </p>
-              <div className="font-mono text-xs uppercase tracking-[0.22em] text-accent-electric">
+              <div className="font-mono text-xs uppercase tracking-[0.22em] text-neon-ultra">
                 1er puesto
               </div>
             </div>
             <article className="achievement-bento lg:col-span-12">
               <div className="grid gap-5 lg:grid-cols-12 lg:items-stretch">
-                <div className="relative overflow-hidden border-2 border-white/75 bg-ink-950 p-2.5 shadow-[8px_8px_0_0_rgba(255,255,255,0.72)] lg:col-span-5 min-h-[260px]">
+                <div className="relative overflow-hidden exhibit-frame bg-ink-950 p-2.5 lg:col-span-5 min-h-[260px]">
                   <img
                     src={assetPath('/presentacionv2.webp')}
                     alt="Presentación del analizador de sentimiento para YouTube"
@@ -161,8 +163,8 @@ export default function TimelineGraph() {
                     className="h-full min-h-[240px] w-full object-cover opacity-95 contrast-105 saturate-95"
                   />
                   <div className="pointer-events-none absolute inset-2.5 bg-[linear-gradient(180deg,transparent_55%,rgba(8,9,14,0.62))]" />
-                  <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between gap-3 border-t-2 border-white/75 bg-ink-950 px-3 py-3">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-accent-electric">
+                  <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between gap-3 border-t border-neon-magenta/40 bg-ink-950 px-3 py-3">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-neon-ultra">
                       demo pública
                     </span>
                     <span className="font-mono text-[10px] uppercase tracking-[0.24em] text-white/55">
@@ -203,7 +205,7 @@ export default function TimelineGraph() {
                       >
                         <div className="flip-card-inner">
                           <div className="flip-card-face flip-card-front">
-                            <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-lime/80">
+                            <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-neon-magenta/80">
                               {card.title}
                             </div>
                             <div className="heading-display mt-3 text-xl text-white">
@@ -223,7 +225,7 @@ export default function TimelineGraph() {
                   <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
                     <a
                       href={`${baseUrl}casos/transferencia-electoral/`}
-                      className="case-cta inline-flex items-center gap-3 border-2 border-black bg-accent-lime px-5 py-3 font-mono text-sm font-bold uppercase tracking-[0.18em] text-ink-950 shadow-[5px_5px_0_0_#000] outline-none transition-[transform,box-shadow] duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[8px_8px_0_0_#000] focus-visible:-translate-x-0.5 focus-visible:-translate-y-0.5"
+                      className="case-cta inline-flex items-center gap-3 border-2 border-ink-950 bg-neon-magenta px-5 py-3 font-mono text-sm font-bold uppercase tracking-[0.18em] text-ink-950 shadow-[5px_5px_0_0_#22102b] outline-none transition-[transform,box-shadow] duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[8px_8px_0_0_#22102b] focus-visible:-translate-x-0.5 focus-visible:-translate-y-0.5"
                     >
                       Ver el caso completo
                       <span className="case-cta__arrow" aria-hidden="true">→</span>

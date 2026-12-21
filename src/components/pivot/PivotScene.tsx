@@ -32,7 +32,7 @@ export function PivotScene({
 }) {
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="100%" role="img" aria-label={`${act.title}. ${act.sub}`}>
-      <rect width={W} height={H} fill="#06060a" />
+      <rect width={W} height={H} fill="#07030a" />
 
       {/* Índice de actos: duplica los botones de abajo, así que en pantallas
           chicas se esconde. */}
@@ -41,10 +41,10 @@ export function PivotScene({
           <g key={a.chip} transform={`translate(${64 + k * 212}, 60)`}>
             <rect
               x="0" y="-16" width="198" height="26"
-              fill={k === actIndex ? '#c6ff3d' : 'rgba(255,255,255,0.04)'}
-              stroke={k === actIndex ? '#c6ff3d' : 'rgba(255,255,255,0.14)'}
+              fill={k === actIndex ? '#ff2bd6' : 'rgba(255,255,255,0.04)'}
+              stroke={k === actIndex ? '#ff2bd6' : 'rgba(255,255,255,0.14)'}
             />
-            <text x="12" y="2" fill={k === actIndex ? '#06060a' : 'rgba(255,255,255,0.6)'}>
+            <text x="12" y="2" fill={k === actIndex ? '#07030a' : 'rgba(255,255,255,0.6)'}>
               {a.chip.toUpperCase()}
             </text>
           </g>
@@ -71,7 +71,7 @@ export function PivotScene({
           if (n.opacity <= 0.01) return null;
           return (
             <g key={n.id} opacity={n.opacity} transform={`translate(${n.x}, ${n.y})`}>
-              <rect width={n.w} height={n.h} fill="#0a0a12" stroke={n.fill} strokeWidth="1.5" />
+              <rect width={n.w} height={n.h} fill="#0d0612" stroke={n.fill} strokeWidth="1.5" />
               <rect width="3" height={n.h} fill={n.fill} />
               <text
                 x="14" y="24"
@@ -102,7 +102,7 @@ export function PivotScene({
       </g>
 
       <rect x="64" y={H - 46} width={W - 128} height="2" fill="rgba(255,255,255,0.1)" />
-      <rect x="64" y={H - 46} width={(W - 128) * progress} height="2" fill="#c6ff3d" />
+      <rect x="64" y={H - 46} width={(W - 128) * progress} height="2" fill="#ff2bd6" />
     </svg>
   );
 }

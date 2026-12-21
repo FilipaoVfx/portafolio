@@ -155,8 +155,8 @@ function Assembly({ plan }: { plan: Plan }) {
               height: NODE_H,
               opacity: Math.min(1, s * 1.4),
               transform: `translateY(${(1 - s) * 10}px) scale(${0.94 + 0.06 * s})`,
-              borderColor: flash > 0.02 ? `rgba(198,255,61,${0.25 + 0.75 * flash})` : nodeBorder(c),
-              boxShadow: flash > 0.02 ? `0 6px 24px rgba(198,255,61,${0.3 * flash})` : undefined,
+              borderColor: flash > 0.02 ? `rgba(255,43,214,${0.25 + 0.75 * flash})` : nodeBorder(c),
+              boxShadow: flash > 0.02 ? `0 6px 24px rgba(255,43,214,${0.3 * flash})` : undefined,
             }}
           >
             <NodeFace c={c} />

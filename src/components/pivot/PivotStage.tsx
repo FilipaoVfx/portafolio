@@ -81,7 +81,7 @@ export default function PivotStage({ plan }: { plan: ReturnType<typeof buildPivo
   const shown = index > 0 && frame < swap ? index - 1 : index;
 
   return (
-    <AbsoluteFill style={{ backgroundColor: '#06060a' }}>
+    <AbsoluteFill style={{ backgroundColor: '#07030a' }}>
       <PivotScene
         nodes={placedNodes}
         edges={placedEdges}

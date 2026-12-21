@@ -10,9 +10,9 @@ export function getStaticPaths() {
 const { project } = Astro.props;
 
 const accentClass = {
-  lime: 'text-accent-lime',
-  electric: 'text-accent-electric',
-  magenta: 'text-accent-magenta',
+  lime: 'text-neon-magenta',
+  electric: 'text-neon-ultra',
+  magenta: 'text-neon-pink',
 };
 const statusLabel = {
   live: 'en vivo',
@@ -92,7 +92,10 @@ const sectionPath = (id: string) => `${baseUrl}#${id}`;
             </div>
 
             <div class="mt-14">
-              <PivotFlow client:visible />
+              <div class="exhibit-frame p-2 md:p-3">
+                <PivotFlow client:visible />
+              </div>
+              <p class="plaque mt-3">Obra · Indexer · el corte</p>
             </div>
 
             <div class="mt-14 grid gap-8 md:grid-cols-3">
@@ -112,8 +115,8 @@ const sectionPath = (id: string) => `${baseUrl}#${id}`;
                   servir.
                 </p>
               </div>
-              <div class="border-l-2 border-accent-lime/70 pl-5">
-                <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-lime">lo que aprendí</div>
+              <div class="border-l-2 border-neon-magenta/70 pl-5">
+                <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-neon-magenta">lo que aprendí</div>
                 <p class="mt-3 text-sm leading-relaxed text-white/75">
                   Pivotar rápido no es cambiar de idea rápido. Es haber
                   construido el sistema con juntas, para poder cortar por una de
@@ -181,7 +184,7 @@ const sectionPath = (id: string) => `${baseUrl}#${id}`;
           <ul class="mt-4 space-y-2">
             {project.learnings.map((l) => (
               <li class="flex items-start gap-3 px-4 py-3 brutal-dark">
-                <span class={`mt-1.5 inline-block w-2 h-2 ${project.accent === 'lime' ? 'bg-accent-lime' : project.accent === 'electric' ? 'bg-accent-electric' : 'bg-accent-magenta'}`} />
+                <span class={`mt-1.5 inline-block w-2 h-2 ${project.accent === 'lime' ? 'bg-neon-magenta' : project.accent === 'electric' ? 'bg-neon-ultra' : 'bg-neon-pink'}`} />
                 <span class="text-sm text-white/85 leading-relaxed">{l}</span>
               </li>
             ))}

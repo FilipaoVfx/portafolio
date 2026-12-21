@@ -19,8 +19,8 @@ const ROW_NEW = 470;
 const col = (i: number) => X0 + i * (NODE_W + GAP);
 
 export const COLOR = {
-  core: '#c6ff3d',
-  next: '#ff3dd1',
+  core: '#ff2bd6',
+  next: '#ff5fa2',
   plain: 'rgba(255,255,255,0.55)',
   dim: 'rgba(255,255,255,0.14)',
   ghost: 'rgba(255,255,255,0.05)',

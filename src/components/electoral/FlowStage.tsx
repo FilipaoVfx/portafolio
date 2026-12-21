@@ -59,7 +59,7 @@ export default function FlowStage({ dots, acts }: { dots: Dot[]; acts: Act[] }) 
   const shown = index > 0 && frame < swap ? index - 1 : index;
 
   return (
-    <AbsoluteFill style={{ backgroundColor: '#06060a' }}>
+    <AbsoluteFill style={{ backgroundColor: '#07030a' }}>
       <FlowScene
         placed={placed}
         act={acts[shown]}

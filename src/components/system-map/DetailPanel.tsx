@@ -23,8 +23,8 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 function Caveat({ text }: { text: string }) {
   return (
-    <p className="mt-4 border-l-2 border-accent-amber bg-accent-amber/[0.06] px-3 py-2 text-sm leading-relaxed text-white/80">
-      <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent-amber">Límite de la evidencia · </span>
+    <p className="mt-4 border-l-2 border-neon-blush bg-neon-blush/[0.06] px-3 py-2 text-sm leading-relaxed text-white/80">
+      <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-neon-blush">Límite de la evidencia · </span>
       {text}
     </p>
   );
@@ -38,7 +38,7 @@ export function RelationRow({ r, direction, components, onSelectEdge }: { r: Arc
       <button
         type="button"
         onClick={() => onSelectEdge(r.id)}
-        className="group flex w-full items-start gap-3 border border-white/10 bg-white/[0.03] px-3 py-2 text-left transition hover:border-white/30 hover:bg-white/[0.06] focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime"
+        className="group flex w-full items-start gap-3 border border-white/10 bg-white/[0.03] px-3 py-2 text-left transition hover:border-white/30 hover:bg-white/[0.06] focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta"
       >
         <span className="mt-0.5 font-mono text-xs text-white/40" aria-hidden="true">
           {direction === 'in' ? '←' : direction === 'out' ? '→' : '·'}
@@ -129,7 +129,7 @@ export function EdgeDetail({ r, components, onSelectNode }: Common & { r: ArchRe
     <button
       type="button"
       onClick={() => onSelectNode(c.id)}
-      className="border-2 border-white/20 bg-ink-900 px-3 py-1.5 text-sm font-semibold text-white transition hover:border-white/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime"
+      className="border-2 border-white/20 bg-ink-900 px-3 py-1.5 text-sm font-semibold text-white transition hover:border-white/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta"
     >
       {c.name}
     </button>
@@ -187,7 +187,7 @@ export function StepDetail({ step, index, components, ir, onSelectNode, onSelect
                 <button
                   type="button"
                   onClick={() => onSelectNode(comp.id)}
-                  className="w-full border border-white/10 bg-white/[0.03] px-3 py-2 text-left text-sm text-white/90 transition hover:border-white/30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-lime"
+                  className="w-full border border-white/10 bg-white/[0.03] px-3 py-2 text-left text-sm text-white/90 transition hover:border-white/30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-neon-magenta"
                 >
                   {comp.name} <span className="text-white/45">· {COMPONENT_TYPE[comp.type].label}</span>
                 </button>

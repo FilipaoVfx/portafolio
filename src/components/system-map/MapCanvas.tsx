@@ -22,7 +22,7 @@ type Props = {
   overlay?: ReactNode;
 };
 
-export const ACTIVE = '#c6ff3d';
+export const ACTIVE = '#ff2bd6';
 export const EDGE_IDLE = 'rgba(255,255,255,0.28)';
 export const ARROW_IDLE = 'rgba(255,255,255,0.35)';
 
@@ -213,7 +213,7 @@ export default function MapCanvas({ layout, components, relationships, selectedN
           return (
             <span
               key={r.id}
-              className={`pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap border border-black bg-accent-lime font-mono font-bold text-ink-950 shadow-[2px_2px_0_0_#000] ${flow ? 'px-1.5 py-0.5 text-[11px]' : 'max-w-[220px] truncate px-1.5 py-0.5 text-[10px]'}`}
+              className={`pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap border border-black bg-neon-magenta font-mono font-bold text-ink-950 shadow-[2px_2px_0_0_#000] ${flow ? 'px-1.5 py-0.5 text-[11px]' : 'max-w-[220px] truncate px-1.5 py-0.5 text-[10px]'}`}
               style={{ left: mid.x, top: mid.y }}
             >
               {text}
@@ -244,7 +244,7 @@ export default function MapCanvas({ layout, components, relationships, selectedN
               onFocus={() => setFocusId(c.id)}
               onMouseEnter={() => setHovered(c.id)}
               onMouseLeave={() => setHovered(null)}
-              className={`group ${nodeBaseClass} transition-[opacity,box-shadow,transform] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-lime ${nodeSurface(c)} ${
+              className={`group ${nodeBaseClass} transition-[opacity,box-shadow,transform] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon-magenta ${nodeSurface(c)} ${
                 selected ? '-translate-x-0.5 -translate-y-0.5' : 'hover:-translate-y-0.5'
               } ${faded ? 'opacity-30' : 'opacity-100'}`}
               style={{

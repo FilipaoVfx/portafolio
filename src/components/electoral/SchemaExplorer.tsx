@@ -9,22 +9,22 @@ import { electoral, fields, originMeta, type FieldOrigin } from '@/data/electora
 const ORIGINS = Object.keys(originMeta) as FieldOrigin[];
 
 const accentText: Record<string, string> = {
-  electric: 'text-accent-electric',
-  lime: 'text-accent-lime',
-  magenta: 'text-accent-magenta',
-  amber: 'text-accent-amber',
+  electric: 'text-neon-ultra',
+  lime: 'text-neon-magenta',
+  magenta: 'text-neon-violet',
+  amber: 'text-neon-blush',
 };
 const accentBg: Record<string, string> = {
-  electric: 'bg-accent-electric',
-  lime: 'bg-accent-lime',
-  magenta: 'bg-accent-magenta',
-  amber: 'bg-accent-amber',
+  electric: 'bg-neon-ultra',
+  lime: 'bg-neon-magenta',
+  magenta: 'bg-neon-violet',
+  amber: 'bg-neon-blush',
 };
 const accentBorder: Record<string, string> = {
-  electric: 'border-accent-electric',
-  lime: 'border-accent-lime',
-  magenta: 'border-accent-magenta',
-  amber: 'border-accent-amber',
+  electric: 'border-neon-ultra',
+  lime: 'border-neon-magenta',
+  magenta: 'border-neon-violet',
+  amber: 'border-neon-blush',
 };
 
 // Los ejemplos son todos texto en el CSV; aquí se muestran como lo que son.
@@ -103,7 +103,7 @@ export default function SchemaExplorer() {
             ))}
           </ul>
 
-          <div className="mt-4 border-l-2 border-accent-lime/70 bg-black/25 px-4 py-4">
+          <div className="mt-4 border-l-2 border-neon-magenta/70 bg-black/25 px-4 py-4">
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <span className="font-mono text-sm text-white">{field.name}</span>
               <span className={`font-mono text-[10px] uppercase tracking-[0.18em] ${accentText[originMeta[field.origin].accent]}`}>
@@ -120,7 +120,7 @@ export default function SchemaExplorer() {
         {/* min-w-0: sin esto el <pre> estira la rejilla y la página entera
             gana scroll horizontal en móvil. */}
         <div className="lg:col-span-7 min-w-0">
-          <div className="border border-white/10 bg-[#06060a]">
+          <div className="border border-white/10 bg-[#07030a]">
             <div className="flex items-center justify-between border-b border-white/10 px-4 py-2.5">
               <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
                 fact_comments · una fila

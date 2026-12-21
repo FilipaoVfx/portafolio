@@ -2,9 +2,9 @@ import type { ComponentType, Confidence, Evidence, EvidenceType, RelationshipTyp
 
 // Cada nivel de confianza tiene glifo y texto: el color nunca va solo.
 export const CONFIDENCE: Record<Confidence, { glyph: string; label: string; hint: string; className: string }> = {
-  confirmed: { glyph: '●', label: 'Confirmado', hint: 'Evidencia directa en código o configuración', className: 'text-accent-lime' },
-  supported: { glyph: '◐', label: 'Respaldado', hint: 'Evidencia indirecta: documentación o configuración no demostrada', className: 'text-accent-electric' },
-  inferred: { glyph: '△', label: 'Inferido', hint: 'Interpretación razonable sin demostración directa', className: 'text-accent-amber' },
+  confirmed: { glyph: '●', label: 'Confirmado', hint: 'Evidencia directa en código o configuración', className: 'text-neon-magenta' },
+  supported: { glyph: '◐', label: 'Respaldado', hint: 'Evidencia indirecta: documentación o configuración no demostrada', className: 'text-neon-ultra' },
+  inferred: { glyph: '△', label: 'Inferido', hint: 'Interpretación razonable sin demostración directa', className: 'text-neon-blush' },
   unknown: { glyph: '?', label: 'Desconocido', hint: 'Sin información suficiente', className: 'text-white/60' },
 };
 export const CONFIDENCE_ORDER: Confidence[] = ['confirmed', 'supported', 'inferred', 'unknown'];
@@ -18,14 +18,14 @@ export const EDGE_DASH: Record<Confidence, string | undefined> = {
 };
 
 export const COMPONENT_TYPE: Record<ComponentType, { label: string; color: string }> = {
-  client: { label: 'Cliente', color: '#c6ff3d' },
-  service: { label: 'Servicio', color: '#3df0ff' },
-  module: { label: 'Módulo', color: '#3df0ff' },
-  job: { label: 'Job', color: '#3df0ff' },
-  database: { label: 'Base de datos', color: '#ffb13d' },
-  'vector-store': { label: 'Vector store', color: '#ffb13d' },
+  client: { label: 'Cliente', color: '#ff2bd6' },
+  service: { label: 'Servicio', color: '#7a5cff' },
+  module: { label: 'Módulo', color: '#7a5cff' },
+  job: { label: 'Job', color: '#7a5cff' },
+  database: { label: 'Base de datos', color: '#ffb3e6' },
+  'vector-store': { label: 'Vector store', color: '#ffb3e6' },
   external: { label: 'Externo', color: '#d4d4dc' },
-  infrastructure: { label: 'Infraestructura', color: '#ff3dd1' },
+  infrastructure: { label: 'Infraestructura', color: '#ff5fa2' },
 };
 
 export const RELATIONSHIP_TYPE: Record<RelationshipType, string> = {
@@ -91,7 +91,7 @@ export function EvidenceList({ evidence, context }: { evidence: Evidence[]; cont
     return (
       <p className="text-sm text-white/55 leading-relaxed">
         Sin evidencia directa en el repositorio. Por eso se marca como{' '}
-        <span className="text-accent-amber">△ inferido</span>.
+        <span className="text-neon-blush">△ inferido</span>.
       </p>
     );
   }
@@ -106,7 +106,7 @@ export function EvidenceList({ evidence, context }: { evidence: Evidence[]; cont
               target="_blank"
               rel="noreferrer"
               onClick={() => track('evidence_opened', { context, path: ev.path })}
-              className="min-w-0 break-all font-mono text-xs text-accent-electric underline decoration-accent-electric/30 underline-offset-4 hover:decoration-accent-electric"
+              className="min-w-0 break-all font-mono text-xs text-neon-ultra underline decoration-neon-ultra/30 underline-offset-4 hover:decoration-neon-ultra"
             >
               {ev.path}
               {ev.dir ? '/' : ''}

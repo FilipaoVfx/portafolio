@@ -19,7 +19,10 @@ const assetPath = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
   <section id="projects" class="section-y relative scroll-mt-24">
     <div class="mx-auto max-w-6xl px-6 sm:px-8 md:px-12 lg:px-14">
       <div class="mb-10 md:mb-14">
-        <h2 class="heading-display text-3xl md:text-5xl">Sistemas, no demos.</h2>
+        <h2 class="heading-display text-3xl md:text-5xl">
+          <span class="block mb-4"><span class="plaque">Sala 01 — Proyectos</span></span>
+          Sistemas, no demos.
+        </h2>
         <p class="mt-4 text-white/60 max-w-xl text-lg">
           Tres proyectos. Tres decisiones. Cada uno resuelve un problema real
           con arquitectura intencional.
@@ -35,15 +38,16 @@ const assetPath = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
   </section>
 
   <section id="quien-soy" class="section-y relative scroll-mt-24 overflow-hidden">
-    <div class="absolute inset-x-0 top-16 h-px bg-gradient-to-r from-transparent via-accent-lime/50 to-transparent"></div>
+    <div class="absolute inset-x-0 top-16 h-px bg-gradient-to-r from-transparent via-neon-magenta/50 to-transparent"></div>
     <div class="mx-auto max-w-6xl px-6 sm:px-8 md:px-12 lg:px-14">
       <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
         <div class="lg:col-span-5">
           <h2 class="heading-display text-4xl md:text-6xl leading-tight">
+            <span class="block mb-4"><span class="plaque">Sala 02 — Quién soy</span></span>
             De creador visual a constructor de sistemas.
           </h2>
           <div class="mt-8 flex items-start gap-5">
-            <div class="relative shrink-0 w-24 h-24 border-2 border-black bg-accent-lime shadow-brutal">
+            <div class="relative shrink-0 w-24 h-24 border-2 border-black bg-neon-magenta shadow-brutal">
               <img
                 src={assetPath('/profile.jpg')}
                 alt="Juan Felipe González"
@@ -60,22 +64,22 @@ const assetPath = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
         </div>
 
         <div class="lg:col-span-7 grid gap-5">
-          <div class="border-2 border-white/80 bg-ink-950 p-5 md:p-6 shadow-[7px_7px_0_0_rgba(255,255,255,0.85)]">
+          <div class="exhibit-frame p-5 md:p-6">
             <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-              <span class="heading-display text-3xl md:text-4xl leading-tight text-accent-lime">2019</span>
-              <span class="font-mono text-xs uppercase tracking-[0.22em] text-white/55">primer negocio · 15 años</span>
+              <span class="heading-display text-3xl md:text-4xl leading-tight text-neon-magenta">2019</span>
+              <span class="font-mono text-xs uppercase tracking-[0.22em] text-white/65">primer negocio · 15 años</span>
             </div>
-            <p class="mt-4 text-sm md:text-base text-white/72 leading-relaxed">
+            <p class="mt-4 text-sm md:text-base text-white/75 leading-relaxed">
               Monté un negocio de edición de video sin tener idea de lo que hacía.
               Vi un problema en mi entorno y quise resolverlo. Ahí aprendí lo que
               ningún curso enseña: detectar una necesidad y vender la solución.
             </p>
           </div>
 
-          <div class="border-2 border-white/80 bg-ink-950 p-5 md:p-6 shadow-[7px_7px_0_0_rgba(255,255,255,0.85)]">
+          <div class="exhibit-frame p-5 md:p-6">
             <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-              <span class="heading-display text-3xl md:text-4xl leading-tight text-accent-electric">Fallé</span>
-              <span class="font-mono text-xs uppercase tracking-[0.22em] text-white/55">el intento que no aguantó</span>
+              <span class="heading-display text-3xl md:text-4xl leading-tight text-neon-blush">Fallé</span>
+              <span class="font-mono text-xs uppercase tracking-[0.22em] text-white/65">el intento que no aguantó</span>
             </div>
             <p class="mt-4 text-sm md:text-base text-white/72 leading-relaxed">
               Quise convertirlo en algo más grande y no aguantó. Sabía algo de
@@ -84,13 +88,13 @@ const assetPath = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
             </p>
           </div>
 
-          <div class="border-2 border-accent-magenta bg-ink-950 p-5 md:p-7 shadow-[9px_9px_0_0_rgba(255,61,209,0.75)]">
+          <div class="border-2 border-neon-pink bg-ink-950 p-5 md:p-7 shadow-[9px_9px_0_0_rgba(255,43,214,0.35)]">
             <div class="grid gap-5 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] md:items-start">
               <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                <span class="heading-display text-4xl md:text-5xl leading-tight text-accent-magenta">Sistemas</span>
-                <span class="font-mono text-xs uppercase tracking-[0.22em] text-white/55">el giro</span>
+                <span class="heading-display text-4xl md:text-5xl leading-tight text-neon-pink">Sistemas</span>
+                <span class="font-mono text-xs uppercase tracking-[0.22em] text-white/65">el giro</span>
               </div>
-              <p class="text-base md:text-lg text-white/76 leading-relaxed">
+              <p class="text-base md:text-lg text-white/75 leading-relaxed">
                 Ese fracaso me mostró el tamaño real del problema, y me expuso
                 temprano a producto, arquitectura y aprendizaje autodidacta.
                 Desde ahí dejé de pensar en pantallas sueltas y empecé a pensar
@@ -121,10 +125,10 @@ const assetPath = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
               ['salida', 'sistemas funcionales'],
             ].map(([label, value]) => (
               <div class="flex items-center justify-between gap-4 border border-white/10 bg-black/20 px-4 py-3">
-                <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-white/55">
+                <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-white/65">
                   {label}
                 </span>
-                <span class="font-mono text-xs text-accent-lime text-right">
+                <span class="font-mono text-xs text-neon-magenta text-right">
                   {value}
                 </span>
               </div>

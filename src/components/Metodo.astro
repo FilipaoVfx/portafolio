@@ -13,35 +13,35 @@ const principles = [
     n: '01',
     title: 'Sistemas, no funcionalidades sueltas',
     body: 'Una funcionalidad aislada es un parche. Un sistema bien diseñado absorbe nuevas piezas sin reescribirse.',
-    accent: 'lime',
+    accent: 'magenta',
   },
   {
     n: '02',
     title: 'Rendimiento es producto',
     body: 'Cada 100ms de latencia es una decisión de experiencia. La velocidad no es optimización: es parte del producto.',
-    accent: 'electric',
+    accent: 'ultra',
   },
   {
     n: '03',
     title: 'Decisiones > demos',
     body: 'Cualquiera clona un tutorial. Lo que importa es por qué elegiste este stack y descartaste otros.',
-    accent: 'magenta',
+    accent: 'pink',
   },
   {
     n: '04',
     title: 'Pensar desde el edge',
     body: 'Estático + edge supera a SSR continuo en la mayoría de casos. Optimiza para distribución, no para servidor.',
-    accent: 'amber',
+    accent: 'blush',
   },
 ];
 
 // El número gigante lleva el acento del principio: el color sigue ahí, sin
 // necesidad de una etiqueta que repita lo que el número ya dice.
 const ghost = {
-  lime: 'text-accent-lime/[0.09] group-hover:text-accent-lime/20',
-  electric: 'text-accent-electric/[0.09] group-hover:text-accent-electric/20',
-  magenta: 'text-accent-magenta/[0.09] group-hover:text-accent-magenta/20',
-  amber: 'text-accent-amber/[0.09] group-hover:text-accent-amber/20',
+  magenta: 'text-neon-magenta/[0.09] group-hover:text-neon-magenta/20',
+  ultra: 'text-neon-ultra/[0.12] group-hover:text-neon-ultra/25',
+  pink: 'text-neon-pink/[0.09] group-hover:text-neon-pink/20',
+  blush: 'text-neon-blush/[0.09] group-hover:text-neon-blush/20',
 };
 
 // El pipeline real de este sitio, configurado en wrangler.toml.
@@ -65,13 +65,16 @@ const applied = [
 ---
 
 <section id="metodo" class="section-y relative scroll-mt-24 overflow-hidden">
-  <div class="absolute inset-x-0 top-10 h-px bg-gradient-to-r from-transparent via-accent-magenta/45 to-transparent"></div>
+  <div class="absolute inset-x-0 top-10 h-px bg-gradient-to-r from-transparent via-neon-magenta/45 to-transparent"></div>
 
   <div class="mx-auto max-w-6xl px-6 sm:px-8 md:px-12 lg:px-14">
     <div class="mb-10 md:mb-14 grid gap-6 lg:grid-cols-12 lg:items-end">
-      <h2 class="lg:col-span-7 heading-display text-3xl md:text-5xl leading-tight">
-        Cómo decido, y cómo lo sostengo.
-      </h2>
+      <div class="lg:col-span-7">
+        <span class="plaque">SALA 05 · NOTAS DEL CURADOR</span>
+        <h2 class="mt-3 heading-display text-3xl md:text-5xl leading-tight">
+          Cómo decido, y cómo lo sostengo.
+        </h2>
+      </div>
       <p class="lg:col-span-4 lg:col-start-9 text-white/62 leading-relaxed">
         Cuatro principios y el pipeline que los hace verdad. Un certificado es
         una afirmación; esto es la evidencia.
@@ -80,10 +83,11 @@ const applied = [
 
     <div class="grid gap-5 md:grid-cols-2">
       {principles.map((p) => (
-        <div class="group brutal-dark p-6 md:p-8 hover:border-white transition relative overflow-hidden">
+        <div class="group exhibit-frame p-6 md:p-8 transition relative overflow-hidden">
           <div aria-hidden="true" class={`absolute -right-4 -top-4 font-display text-[120px] leading-none font-bold transition select-none ${ghost[p.accent as keyof typeof ghost]}`}>
             {p.n}
           </div>
+          <span class="plaque relative mb-3">NOTA {p.n}</span>
           <h3 class="relative heading-display text-2xl pr-16">{p.title}</h3>
           <p class="relative mt-3 text-white/70 leading-relaxed text-sm">
             {p.body}
@@ -99,7 +103,7 @@ const applied = [
           Este portfolio se despliega solo.
         </h3>
         <p class="mt-6 text-white/65 leading-relaxed">
-          Cada push a <span class="font-mono text-accent-lime">main</span>
+          Cada push a <span class="font-mono text-neon-magenta">main</span>
           {' '}dispara un build en Cloudflare que compila el sitio y lo publica en
           el edge. Sin subir carpetas a mano, sin pasos que solo yo sé ejecutar.
         </p>
@@ -116,7 +120,7 @@ const applied = [
       <ol class="lg:col-span-7 lg:col-start-6 grid gap-1.5">
         {pipeline.map((p, i) => (
           <li class="grid grid-cols-[1.6rem_7rem_1fr] items-baseline gap-4 border-b border-white/10 py-3">
-            <span class="font-mono text-[10px] text-accent-magenta tabular-nums">
+            <span class="font-mono text-[10px] text-neon-pink tabular-nums">
               {String(i + 1).padStart(2, '0')}
             </span>
             <span class="font-mono text-xs uppercase tracking-[0.16em] text-white">
@@ -130,10 +134,10 @@ const applied = [
       </ol>
     </div>
 
-    <div class="mt-10 grid gap-px border border-white/10 bg-white/10 sm:grid-cols-3 lg:grid-cols-5">
+    <div class="mt-10 grid gap-px border border-neon-magenta/25 bg-neon-magenta/15 sm:grid-cols-3 lg:grid-cols-5">
       {applied.map((a) => (
         <div class="bg-ink-950 px-4 py-4">
-          <div class="font-mono text-sm text-accent-lime">{a.value}</div>
+          <div class="font-mono text-sm text-neon-magenta">{a.value}</div>
           <div class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
             {a.label}
           </div>

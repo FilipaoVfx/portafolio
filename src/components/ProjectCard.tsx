@@ -12,9 +12,9 @@ const ArchitectureBack = lazy(loadBack);
 const OWN_CONTROLS = 'a, button, input, select, textarea, summary, [role="button"]';
 
 const accentMap: Record<Project['accent'], { bg: string; text: string; shadow: string; hex: string }> = {
-  lime: { bg: 'bg-accent-lime', text: 'text-accent-lime', shadow: 'hover:shadow-glow', hex: '#c6ff3d' },
-  electric: { bg: 'bg-accent-electric', text: 'text-accent-electric', shadow: 'hover:shadow-glow-cyan', hex: '#3df0ff' },
-  magenta: { bg: 'bg-accent-magenta', text: 'text-accent-magenta', shadow: 'hover:shadow-[0_0_40px_rgba(255,61,209,0.35)]', hex: '#ff3dd1' },
+  lime: { bg: 'bg-neon-magenta', text: 'text-neon-magenta', shadow: 'hover:shadow-glow', hex: '#ff2bd6' },
+  electric: { bg: 'bg-neon-ultra', text: 'text-neon-ultra', shadow: 'hover:shadow-[0_0_40px_rgba(122,92,255,0.35)]', hex: '#7a5cff' },
+  magenta: { bg: 'bg-neon-pink', text: 'text-neon-pink', shadow: 'hover:shadow-[0_0_40px_rgba(255,95,162,0.35)]', hex: '#ff5fa2' },
 };
 
 const statusLabel: Record<Project['status'], string> = {
@@ -28,24 +28,24 @@ const routePath = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
 const assetPath = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
 
 const stackColor: Record<string, string> = {
-  Astro: '#c6ff3d',
-  React: '#c6ff3d',
-  TS: '#c6ff3d',
-  TypeScript: '#c6ff3d',
-  Tauri: '#c6ff3d',
-  Node: '#3df0ff',
-  Postgres: '#3df0ff',
-  WebSockets: '#3df0ff',
-  Tailwind: '#c6ff3d',
-  PWA: '#c6ff3d',
-  'Chrome MV3': '#c6ff3d',
-  Cloudflare: '#ff3dd1',
-  'Durable Objects': '#ff3dd1',
-  Docker: '#ff3dd1',
-  Supabase: '#ffb13d',
-  pgvector: '#ffb13d',
-  'D3.js': '#ffb13d',
-  Sharp: '#ffb13d',
+  Astro: '#ff2bd6',
+  React: '#ff2bd6',
+  TS: '#ff2bd6',
+  TypeScript: '#ff2bd6',
+  Tauri: '#ff2bd6',
+  Node: '#b14dff',
+  Postgres: '#b14dff',
+  WebSockets: '#b14dff',
+  Tailwind: '#ff2bd6',
+  PWA: '#ff2bd6',
+  'Chrome MV3': '#ff2bd6',
+  Cloudflare: '#ff5fa2',
+  'Durable Objects': '#ff5fa2',
+  Docker: '#ff5fa2',
+  Supabase: '#ffb3e6',
+  pgvector: '#ffb3e6',
+  'D3.js': '#ffb3e6',
+  Sharp: '#ffb3e6',
 };
 
 function chipColor(s: string) {
@@ -117,15 +117,19 @@ export default function ProjectCard({ project, index, hasSystemMap = false }: { 
         ref={cardRef}
         onClick={onCardClick}
         onPointerEnter={load}
-        className={`group/card glass-strong border-2 border-white/15 shadow-brutal-lg ${a.shadow} rounded-lg overflow-hidden transition-[box-shadow,transform,border-color] duration-300 ${
-          hasSystemMap ? 'cursor-pointer hover:-translate-y-1 hover:border-white/30' : ''
+        className={`group/card glass-strong exhibit-frame scanlines border-2 border-neon-magenta/30 ${a.shadow} rounded-lg overflow-hidden transition-[box-shadow,transform,border-color] duration-300 ${
+          hasSystemMap ? 'cursor-pointer hover:-translate-y-1 hover:border-neon-magenta/70' : ''
         }`}
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
           <div className={`p-6 md:p-8 flex flex-col justify-center lg:py-10 ${project.link ? 'lg:col-span-5' : 'lg:col-span-12'}`}>
+            <div className="mb-3">
+              <span className="plaque">
+                SALA 01 · OBRA {String(index + 1).padStart(2, '0')} · {project.stack.slice(0, 2).join(' / ')}
+              </span>
+            </div>
             <div className="flex flex-wrap items-center gap-2 mb-5">
-              <span className={`font-mono text-sm font-bold ${a.text}`}>0{index + 1}</span>
-              <span className={`inline-block h-3 w-3 ${a.bg} border-2 border-black`} />
+              <span className={`inline-block h-3 w-3 ${a.bg} border border-ink-950 shadow-[0_0_10px_currentColor] ${a.text}`} />
               <span className="chip uppercase">{statusLabel[project.status]}</span>
               {project.stack.map((s) => (
                 <span
@@ -164,8 +168,8 @@ export default function ProjectCard({ project, index, hasSystemMap = false }: { 
                 >
                   <div className="flex items-center justify-between px-1 pb-2 font-mono text-[10px] uppercase tracking-wider">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-accent-magenta" />
-                      <span className="w-2 h-2 rounded-full bg-accent-amber" />
+                      <span className="w-2 h-2 rounded-full bg-neon-pink" />
+                      <span className="w-2 h-2 rounded-full bg-neon-blush" />
                       <span
                         className="w-2 h-2 rounded-full"
                         style={{ backgroundColor: a.hex }}
@@ -203,7 +207,7 @@ export default function ProjectCard({ project, index, hasSystemMap = false }: { 
                         </div>
                       </div>
                       {hasSystemMap ? (
-                        <span className="chip shrink-0 transition group-hover/card:border-transparent group-hover/card:bg-accent-lime group-hover/card:text-ink-950">
+                        <span className="chip shrink-0 transition group-hover/card:border-transparent group-hover/card:bg-neon-magenta group-hover/card:text-ink-950">
                           arquitectura <span aria-hidden="true">↻</span>
                         </span>
                       ) : (
